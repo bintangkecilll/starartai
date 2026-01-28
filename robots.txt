@@ -1,0 +1,19 @@
+# Star Art AI - Robots.txt
+# https://starartai.com
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://starartai.com/sitemap.xml
+
+# Disallow admin and private areas
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*.json$
+
+# Allow all images
+Allow: /assets/images/
+
+# Crawl delay for politeness
+Crawl-delay: 1
